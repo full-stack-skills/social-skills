@@ -1,0 +1,4 @@
+interface:
+  display_name: "Internal Comms"
+  short_description: "A set of resources for writing internal communications…"
+  default_prompt: "Use $internal-comms to help with my current task: A set of resources for writing internal communications — status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, and project updates — using…"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slack Gif Creator"
+  short_description: "Knowledge and utilities for creating animated GIFs optimized…"
+  default_prompt: "Use $slack-gif-creator to help with my current task: Knowledge and utilities for creating animated GIFs optimized for Slack."
